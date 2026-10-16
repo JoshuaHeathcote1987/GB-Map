@@ -87798,27 +87798,27 @@ $grp GenericEntity : "{17268A1479D32278}PrefabLibrary/DefaultLibrary/Infrastruct
   angles 0 -43.478 0
  }
  {
-  coords 5210.879 6.163 5332.792
+  coords 5210.498 5.818 5332.438
   angles 0 47.073 0
  }
  {
-  coords 5220.175 6.448 5323.138
+  coords 5219.849 5.812 5322.835
   angles 0 47.073 0
  }
  {
-  coords 5204.047 6.235 5339.852
+  coords 5203.62 5.925 5339.455
   angles 0 47.073 0
  }
  {
-  coords 5247.494 5.243 5366.689
+  coords 5247.353 5.491 5366.546
   angles 0 -135.113 0
  }
  {
-  coords 5237.756 5.455 5376.517
+  coords 5237.718 5.628 5376.479
   angles 0 -135.113 0
  }
  {
-  coords 5255.342 5.203 5358.514
+  coords 5255.403 5.459 5358.575
   angles 0 -135.113 0
  }
 }
@@ -89561,7 +89561,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{38CC50480D29CCFD}PrefabLibrary/De
   scale 0.909
  }
 }
-$grp SCR_DestructibleBuildingEntity : "{39D2958B7511D5DC}Prefabs/Structures/Cultural/Cemeteries/Tombstones/GraveStone_E_01_Base.et" {
+$grp StaticModelEntity : "{39D2958B7511D5DC}Prefabs/Structures/Cultural/Cemeteries/Tombstones/GraveStone_E_01_Base.et" {
  {
   coords 5380.865 -0.001 5116.699
   angles 0 -107.733 0
@@ -90706,7 +90706,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5204.57 24.216 5362.552
+  coords 5204.569 24.196 5362.552
   angles -0.217 46.072 90.89
   scale 2.25
  }
@@ -90721,7 +90721,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5209.745 24.187 5367.541
+  coords 5209.745 24.179 5367.541
   angles -0.217 46.072 90.89
   scale 2.25
  }
@@ -90751,7 +90751,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5220.889 24.134 5378.196
+  coords 5220.89 24.123 5378.196
   angles -0.217 46.072 90.89
   scale 2.25
  }
@@ -90766,8 +90766,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5199.753 24.239 5357.832
-  angles -0.217 46.072 90.89
+  coords 5199.752 24.22 5357.832
+  angles -0.21 46.072 90.89
   scale 2.25
  }
  {
@@ -90816,7 +90816,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5215.656 24.393 5397.418
+  coords 5215.604 24.393 5397.367
   angles 0.34 -44.543 90.207
   scale 2.25
  }
@@ -90831,7 +90831,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5224.054 24.322 5388.896
+  coords 5224.039 24.322 5388.881
   angles 0.34 -44.543 90.207
   scale 2.25
  }
@@ -90861,7 +90861,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5210.089 24.487 5402.962
+  coords 5210.072 24.445 5402.978
   angles 0.34 -44.543 90.207
   scale 2.25
  }
@@ -90876,8 +90876,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5252.481 24.525 5367.317
-  angles -0.211 46.072 90.337
+  coords 5252.481 24.604 5367.317
+  angles -0.211 46.072 89.617
   scale 2.25
  }
  {
@@ -90891,8 +90891,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5232.212 24.483 5383.101
-  angles -0.341 135.079 89.795
+  coords 5232.115 24.537 5383.005
+  angles 0.363 135.077 89.795
   scale 2.25
  }
  {
@@ -90921,8 +90921,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5242.95 24.605 5372.107
-  angles -0.341 135.079 89.795
+  coords 5242.95 24.558 5372.107
+  angles 0.379 135.076 89.783
   scale 2.25
  }
  {
@@ -90936,8 +90936,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5259.177 24.499 5355.592
-  angles -0.341 135.079 89.795
+  coords 5259.01 24.584 5355.82
+  angles 0.021 135.078 89.795
   scale 2.25
  }
  {
@@ -90951,8 +90951,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5262.64 24.527 5352.121
-  angles -0.341 135.079 89.795
+  coords 5259.396 24.573 5355.344
+  angles 0.736 135.075 89.795
   scale 2.25
  }
  {
@@ -90996,7 +90996,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5270.142 24.525 5354.423
+  coords 5270.143 24.572 5354.423
   angles 0.34 -44.543 90.207
   scale 2.25
  }
@@ -91176,7 +91176,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5208.886 24.981 5328.107
+  coords 5208.786 24.982 5328.01
   angles -0.212 46.205 90.337
   scale 2.25
  }
@@ -91206,8 +91206,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5194.305 25.118 5337.998
-  angles -0.34 135.212 89.794
+  coords 5193.979 25.012 5338.287
+  angles 1.021 135.652 89.802
   scale 2.25
  }
  {
@@ -91236,7 +91236,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5198.796 24.539 5387.404
+  coords 5198.795 24.497 5387.404
   angles -0.211 46.051 90.338
   scale 2.25
  }
@@ -91251,7 +91251,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5203.967 24.511 5392.391
+  coords 5203.966 24.475 5392.391
   angles -0.211 46.051 90.338
   scale 2.25
  }
@@ -91266,7 +91266,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5193.092 24.583 5386.63
+  coords 5193.092 24.548 5386.63
   angles 0.347 -46.579 90.194
   scale 2.25
  }
@@ -91281,7 +91281,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5183.655 24.529 5371.479
+  coords 5183.655 24.564 5371.479
   angles -0.189 42.42 90.351
   scale 2.25
  }
@@ -91331,7 +91331,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5210.896 16.96 5402.568
+  coords 5210.804 16.963 5402.478
   angles 0.34 -44.543 -178.756
   scale 2.25
  }
@@ -91361,7 +91361,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5197.038 24.572 5392.952
+  coords 5197.038 24.519 5392.952
   angles 0.339 -44.533 90.207
   scale 2.25
  }
