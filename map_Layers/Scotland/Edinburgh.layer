@@ -89509,6 +89509,13 @@ $grp SCR_DestructibleBuildingEntity : "{38A5F3E4578087AB}Prefabs/Structures/Hous
   }
   coords 5534.132 -0.546 5231.886
   angles 0 -56.378 0
+  {
+   GameEnvironmentProbeEntity {
+    ID "5E6A90E50A452374"
+    LVReflectionBrightness -0.9
+    LVDiffuseBrightness -0.5
+   }
+  }
  }
  {
   components {
@@ -91597,6 +91604,13 @@ $grp SCR_DestructibleBuildingEntity : "{75CF81F88D4C3998}PrefabLibrary/DefaultLi
   }
   coords 5571.728 0.622 5291.778
   angles 0 -58.538 0
+  {
+   GameEnvironmentProbeEntity {
+    ID "5E647A24FB40B983"
+    LVReflectionBrightness -0.9
+    LVDiffuseBrightness -0.5
+   }
+  }
  }
  {
   components {
@@ -91619,6 +91633,12 @@ $grp SCR_DestructibleBuildingEntity : "{75CF81F88D4C3998}PrefabLibrary/DefaultLi
   }
   coords 5562.027 0.212 5276.188
   angles 0 -58.166 0
+  {
+   GameEnvironmentProbeEntity {
+    ID "5E647A24FB40B983"
+    LVDiffuseBrightness -0.5
+   }
+  }
  }
  {
   components {

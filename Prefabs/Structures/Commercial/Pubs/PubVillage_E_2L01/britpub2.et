@@ -3,6 +3,11 @@ SCR_DestructibleBuildingEntity : "{0B1B8B16E7E9481F}Prefabs/Structures/Commercia
  coords 0 0 0
  angles 14.504 -14.752 -11.028
  {
+  GameEnvironmentProbeEntity {
+   ID "5218AE30E4339351"
+   LVReflectionBrightness -0.33
+   LVDiffuseBrightness -0.33
+  }
   $grp GenericEntity : "{234CF9A4AE06D5ED}Prefabs/Structures/BuildingParts/Signs/Commercial/SignCommercial_02_Pub_V1.et" {
    {
     ID "69B12A353C840A01"

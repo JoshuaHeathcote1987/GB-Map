@@ -3,6 +3,11 @@ SCR_DestructibleBuildingEntity : "{9064E65F34097C8F}Prefabs/Structures/Commercia
  coords 0 0 0
  angles 24.546 -44 0
  {
+  GameEnvironmentProbeEntity {
+   ID "5E649B5E299AFA60"
+   LVReflectionBrightness -0.33
+   LVDiffuseBrightness -0.33
+  }
   $grp Building : "{0B1A0417822E5D17}Prefabs/Structures/BuildingParts/Windows/win_village_E_A_195x142_3_B_brown.et" {
    {
     ID "69B119EF235BE9E5"
