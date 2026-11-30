@@ -87778,11 +87778,11 @@ $grp SCR_DestructibleEntity : "{169C3A37C9B11E55}Prefabs/Structures/Walls/Metal/
 }
 $grp GenericEntity : "{17268A1479D32278}PrefabLibrary/DefaultLibrary/Infrastructure/Lamps/LampStreet_E_03_addon/LampStreet_E_03_addon.et" {
  {
-  coords 5256.173 5.81 5346.698
+  coords 5256.266 5.419 5346.6
   angles 0 -43.478 0
  }
  {
-  coords 5244.078 5.924 5335.008
+  coords 5244.131 5.455 5334.952
   angles 0 -43.478 0
  }
  {
@@ -87790,7 +87790,7 @@ $grp GenericEntity : "{17268A1479D32278}PrefabLibrary/DefaultLibrary/Infrastruct
   angles 0 -43.478 0
  }
  {
-  coords 5250.13 5.792 5340.847
+  coords 5250.183 5.449 5340.791
   angles 0 -43.478 0
  }
  {
@@ -87798,27 +87798,27 @@ $grp GenericEntity : "{17268A1479D32278}PrefabLibrary/DefaultLibrary/Infrastruct
   angles 0 -43.478 0
  }
  {
-  coords 5210.498 5.818 5332.438
+  coords 5210.576 5.767 5332.51
   angles 0 47.073 0
  }
  {
-  coords 5219.849 5.812 5322.835
+  coords 5219.905 5.677 5322.887
   angles 0 47.073 0
  }
  {
-  coords 5203.62 5.925 5339.455
+  coords 5203.721 5.78 5339.549
   angles 0 47.073 0
  }
  {
-  coords 5247.353 5.491 5366.546
+  coords 5247.353 5.423 5366.546
   angles 0 -135.113 0
  }
  {
-  coords 5237.718 5.628 5376.479
+  coords 5237.718 5.584 5376.479
   angles 0 -135.113 0
  }
  {
-  coords 5255.403 5.459 5358.575
+  coords 5255.403 5.406 5358.575
   angles 0 -135.113 0
  }
 }
@@ -88316,16 +88316,16 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{2744DB5B79E2F462}PrefabLibrary/De
   angles 0 -70.162 0
  }
  {
-  coords 5389.692 24.094 5236.51
-  angles 0 134.421 0
+  coords 5389.732 25.412 5236.551
+  angles 0 134.421 -2.481
  }
  {
   coords 5373.058 45.593 5227.877
   angles -0.166 162.093 -176.829
  }
  {
-  coords 5351.874 46.306 5223.404
-  angles -1.392 -174.933 -177.145
+  coords 5354.1 46.296 5222.811
+  angles -1.392 -174.933 179.991
  }
  {
   coords 5333.634 24.869 5225.6
@@ -89509,13 +89509,6 @@ $grp SCR_DestructibleBuildingEntity : "{38A5F3E4578087AB}Prefabs/Structures/Hous
   }
   coords 5534.132 -0.546 5231.886
   angles 0 -56.378 0
-  {
-   GameEnvironmentProbeEntity {
-    ID "5E6A90E50A452374"
-    LVReflectionBrightness -0.9
-    LVDiffuseBrightness -0.5
-   }
-  }
  }
  {
   components {
@@ -89986,7 +89979,7 @@ $grp SCR_DestructibleBuildingEntity : "{4EEE140BBF69CAB3}Prefabs/Structures/Cult
   angles 0 178.412 0
  }
  {
-  coords 6782.33 -5.486 1440.165
+  coords 6782.309 -5.439 1439.645
   angles 0 2.291 0
  }
  {
@@ -90713,7 +90706,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5204.569 24.196 5362.552
+  coords 5204.569 24.234 5362.551
   angles -0.217 46.072 90.89
   scale 2.25
  }
@@ -90728,7 +90721,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5209.745 24.179 5367.541
+  coords 5209.746 24.226 5367.541
   angles -0.217 46.072 90.89
   scale 2.25
  }
@@ -90743,7 +90736,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5215.049 24.149 5372.584
+  coords 5215.049 24.195 5372.583
   angles -0.217 46.072 90.89
   scale 2.25
  }
@@ -90758,7 +90751,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5220.89 24.123 5378.196
+  coords 5220.797 24.165 5378.292
   angles -0.217 46.072 90.89
   scale 2.25
  }
@@ -90773,7 +90766,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5199.752 24.22 5357.832
+  coords 5199.752 24.261 5357.832
   angles -0.21 46.072 90.89
   scale 2.25
  }
@@ -90788,7 +90781,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5190.55 24.296 5353.668
+  coords 5190.551 24.35 5353.667
   angles -0.893 135.081 89.799
   scale 2.25
  }
@@ -90959,7 +90952,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
    }
   }
   coords 5259.396 24.573 5355.344
-  angles 0.736 135.075 89.795
+  angles 0.373 135.076 89.795
   scale 2.25
  }
  {
@@ -91093,8 +91086,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5232.581 24.826 5313.15
-  angles -0.217 46.072 90.89
+  coords 5232.581 24.803 5313.15
+  angles -0.576 46.066 90.89
   scale 2.25
  }
  {
@@ -91123,7 +91116,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5188.589 24.989 5343.764
+  coords 5188.718 24.972 5343.893
   angles -0.34 135.212 89.794
   scale 2.25
  }
@@ -91138,23 +91131,23 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5218.925 24.967 5312.781
-  angles -0.34 135.212 89.794
+  coords 5220.593 24.861 5315.999
+  angles 0.247 -133.233 90.221
   scale 2.25
  }
  {
   components {
    MeshObject "{547A8804AA50F719}" {
     Materials {
-     MaterialAssignClass "{69BAA2327591F13B}" {
+     MaterialAssignClass "{6AFB20CDB7C52E05}" {
       SourceMaterial "Assets/Structures/BuildingsParts/Entry/Data/ConcreteStairs_02_Sides"
       AssignedMaterial "{BA9EC0E1B123326E}Assets/Clutter/Rocks/Data/pebbledash5.emat"
      }
     }
    }
   }
-  coords 5215.515 24.982 5316.303
-  angles -0.34 135.212 89.794
+  coords 5215.468 24.909 5321.405
+  angles 0.274 -133.372 89.657
   scale 2.25
  }
  {
@@ -91168,8 +91161,8 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5214.623 24.926 5327.178
-  angles 0.339 -44.41 90.208
+  coords 5209.705 24.954 5327.371
+  angles 0.21 -134.093 89.662
   scale 2.25
  }
  {
@@ -91183,7 +91176,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5208.786 24.982 5328.01
+  coords 5208.944 24.981 5328.161
   angles -0.212 46.205 90.337
   scale 2.25
  }
@@ -91198,7 +91191,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5199.313 25.054 5332.848
+  coords 5199.431 25.053 5332.965
   angles -0.34 135.212 89.794
   scale 2.25
  }
@@ -91213,7 +91206,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5193.979 25.012 5338.287
+  coords 5194.099 25.011 5338.405
   angles 1.021 135.652 89.802
   scale 2.25
  }
@@ -91338,7 +91331,7 @@ $grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5210.804 16.963 5402.478
+  coords 5210.78 16.964 5402.455
   angles 0.34 -44.543 -178.756
   scale 2.25
  }
@@ -91582,6 +91575,12 @@ $grp SCR_DestructibleBuildingEntity : "{75CF81F88D4C3998}PrefabLibrary/DefaultLi
   }
   coords 5541.894 -0.159 5245.512
   angles 0 -57.079 0
+  {
+   GameEnvironmentProbeEntity {
+    ID "5E647A24FB40B983"
+    LVDiffuseBrightness -2
+   }
+  }
  }
  {
   components {
@@ -95538,7 +95537,7 @@ $grp StaticModelEntity : "{CAF8666F26CEB7AD}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5199.669 21.706 5400.25
+  coords 5199.696 21.706 5400.222
   angles 0 45.787 0
  }
  {
@@ -95566,16 +95565,36 @@ $grp StaticModelEntity : "{CAF8666F26CEB7AD}Prefabs/Structures/BuildingParts/Ent
     }
    }
   }
-  coords 5181.741 21.386 5382.048
+  coords 5181.708 21.386 5382.081
   angles 0 -135.638 0
  }
  {
-  coords 5185.388 21.385 5385.837
+  components {
+   MeshObject "{547A8804AA50F719}" {
+    Materials {
+     MaterialAssignClass "{6AFB20CC88DAD73E}" {
+      SourceMaterial "Assets/Structures/BuildingsParts/Entry/Data/ConcreteStairs_02_Narrow"
+      AssignedMaterial "{BA9EC0E1B123326E}Assets/Clutter/Rocks/Data/pebbledash5.emat"
+     }
+    }
+   }
+  }
+  coords 5185.313 21.385 5385.771
   angles 0 -135.638 0
  }
  {
-  coords 5196.122 21.422 5396.584
-  angles 0 43.237 0
+  components {
+   MeshObject "{547A8804AA50F719}" {
+    Materials {
+     MaterialAssignClass "{6AFB20CCA02AD64F}" {
+      SourceMaterial "Assets/Structures/BuildingsParts/Entry/Data/ConcreteStairs_02_Narrow"
+      AssignedMaterial "{BA9EC0E1B123326E}Assets/Clutter/Rocks/Data/pebbledash5.emat"
+     }
+    }
+   }
+  }
+  coords 5195.998 21.422 5396.652
+  angles 0 46.235 0
  }
  {
   coords 5161.722 24.332 5321.024
@@ -97495,7 +97514,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5197.317 20.059 5355.602
+  coords 5197.38 20.059 5355.537
   angles 0 -44.063 0
   scale 1.14
  }
@@ -97510,7 +97529,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5202.993 20.089 5361.156
+  coords 5203.091 20.06 5361.055
   angles 0 -44.063 0
   scale 1.14
  }
@@ -97525,7 +97544,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5208.652 20.059 5366.651
+  coords 5208.736 20.059 5366.564
   angles 0 -44.063 0
   scale 1.14
  }
@@ -97540,7 +97559,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5214.25 20.059 5372.124
+  coords 5214.37 20.059 5372
   angles 0 -44.063 0
   scale 1.14
  }
@@ -97555,7 +97574,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5219.88 20.059 5377.681
+  coords 5220.053 20.059 5377.502
   angles 0 -44.063 0
   scale 1.14
  }
@@ -97570,7 +97589,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5225.55 20.059 5383.171
+  coords 5225.791 20.059 5383.044
   angles 0 -44.063 0
   scale 1.14
  }
@@ -98029,7 +98048,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5234.585 19.855 5390.622
+  coords 5234.585 19.84 5390.622
   angles 0 -133.768 -0.391
   scale 1.14
  }
@@ -98048,7 +98067,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5217.372 19.912 5408.573
+  coords 5217.296 19.971 5408.652
   angles 0 -133.768 0
   scale 1.14
  }
@@ -98067,7 +98086,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5223.594 19.925 5402.013
+  coords 5223.578 19.943 5402.09
   angles 0 -133.768 -0.391
   scale 1.14
  }
@@ -98086,7 +98105,7 @@ $grp SCR_DestructibleBuildingEntity : "{DB114F623141F302}Prefabs/Structures/Wall
     }
    }
   }
-  coords 5229.06 19.902 5396.326
+  coords 5229.326 19.891 5396.107
   angles 0 -133.768 -0.391
   scale 1.14
  }
@@ -98486,7 +98505,7 @@ $grp Tree : "{DE7FC095F656695C}Prefabs/Vegetation/Tree/t_picea_abies/t_picea_abi
   scale 0.57
  }
  {
-  coords 5387.294 0 5235.449
+  coords 5385.018 0 5232.648
   angles 0 -153.865 0
   scale 0.57
  }
